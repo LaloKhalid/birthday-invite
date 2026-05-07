@@ -104,13 +104,13 @@ export default function MiniGame({ onComplete }) {
         transition={{ delay: 0.2 }}
       >
         <p className="text-xs font-semibold uppercase tracking-widest text-blush-300 mb-1">
-          Mini Adventure
+          Mini-äventyr
         </p>
         <h2 className="font-display text-3xl sm:text-4xl font-bold shimmer-text">
-          Find the Hidden Stars!
+          Hitta de gömda stjärnorna!
         </h2>
         <p className="mt-2 text-blush-300 text-sm sm:text-base">
-          Tap <strong>{STARS_NEEDED}</strong> glowing stars to unlock Arya's invitation ✨
+          Tryck på <strong>{STARS_NEEDED}</strong> lysande stjärnor för att öppna Aryas inbjudan ✨
         </p>
       </motion.div>
 
@@ -177,7 +177,7 @@ export default function MiniGame({ onComplete }) {
         {/* Hint text inside board */}
         <div className="absolute bottom-6 left-0 right-0 text-center pointer-events-none">
           <p className="text-xs text-blush-200 italic">
-            👀 Look carefully... stars are hiding!
+            👀 Titta noga... stjärnorna gömmer sig!
           </p>
         </div>
       </motion.div>
@@ -199,9 +199,9 @@ export default function MiniGame({ onComplete }) {
               🎉
             </motion.div>
             <h3 className="font-display text-4xl font-bold shimmer-text text-center">
-              You Did It!
+              Du klarade det!
             </h3>
-            <p className="mt-2 text-blush-400 text-lg">Opening Arya's surprise…</p>
+            <p className="mt-2 text-blush-400 text-lg">Öppnar Aryas överraskning…</p>
           </motion.div>
         )}
       </AnimatePresence>

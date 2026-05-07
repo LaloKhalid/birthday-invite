@@ -126,7 +126,7 @@ export default function RevealScreen({ onDone }) {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.6 }}
         >
-          {chestOpen ? 'Your Invitation!' : 'A Magical Surprise!'}
+          {chestOpen ? 'Din inbjudan!' : 'En magisk överraskning!'}
         </motion.h2>
 
         <motion.p
@@ -135,7 +135,7 @@ export default function RevealScreen({ onDone }) {
           animate={{ opacity: 1 }}
           transition={{ delay: 0.9 }}
         >
-          {chestOpen ? 'Revealing the magic…' : 'Opening the treasure chest…'}
+          {chestOpen ? 'Avslöjar magin…' : 'Öppnar skattkistan…'}
         </motion.p>
 
         {/* Loading dots */}

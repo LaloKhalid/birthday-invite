@@ -42,7 +42,7 @@ export default function CountdownTimer() {
   if (timeLeft.past) {
     return (
       <p className="text-center font-display text-xl text-blush-300 italic">
-        🎉 The party has begun!
+        🎉 Festen har börjat!
       </p>
     )
   }
@@ -50,13 +50,13 @@ export default function CountdownTimer() {
   return (
     <div className="text-center">
       <p className="text-sm font-semibold text-gold-500 uppercase tracking-widest mb-4">
-        ✨ Countdown to the Magic ✨
+        ✨ Nedräkning till magin ✨
       </p>
       <div className="flex gap-3 justify-center">
-        <TimeUnit value={timeLeft.days} label="Days" />
-        <TimeUnit value={timeLeft.hours} label="Hours" />
-        <TimeUnit value={timeLeft.minutes} label="Mins" />
-        <TimeUnit value={timeLeft.seconds} label="Secs" />
+        <TimeUnit value={timeLeft.days} label="Dagar" />
+        <TimeUnit value={timeLeft.hours} label="Timmar" />
+        <TimeUnit value={timeLeft.minutes} label="Min" />
+        <TimeUnit value={timeLeft.seconds} label="Sek" />
       </div>
     </div>
   )

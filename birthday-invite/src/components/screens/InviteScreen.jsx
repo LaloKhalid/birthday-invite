@@ -37,31 +37,31 @@ function DetailCard({ icon, label, value, gradient }) {
 const DETAILS = [
   {
     icon: '📅',
-    label: 'Date',
+    label: 'Datum',
     value: partyData.date,
     gradient: 'linear-gradient(90deg, #FFB6C1, #FFD700)',
   },
   {
     icon: '⏰',
-    label: 'Time',
+    label: 'Tid',
     value: partyData.time,
     gradient: 'linear-gradient(90deg, #DDA0DD, #FFB6C1)',
   },
   {
     icon: '📍',
-    label: 'Location',
+    label: 'Plats',
     value: `${partyData.location}\n${partyData.address}`,
     gradient: 'linear-gradient(90deg, #F5D563, #FFB6C1)',
   },
   {
     icon: '👗',
-    label: 'Dress Code',
+    label: 'Klädkod',
     value: partyData.dressCode,
     gradient: 'linear-gradient(90deg, #DDA0DD, #F5D563)',
   },
   {
     icon: '💌',
-    label: 'RSVP By',
+    label: 'OSA senast',
     value: partyData.rsvpBy,
     gradient: 'linear-gradient(90deg, #FFB6C1, #DDA0DD)',
   },
@@ -112,19 +112,19 @@ export default function InviteScreen({ guestName }) {
           </motion.div>
 
           <p className="text-xs font-semibold uppercase tracking-widest text-blush-300 mb-1">
-            You're Invited
+            Du är inbjuden
           </p>
           <h1 className="font-display text-3xl sm:text-4xl font-bold leading-tight mb-1">
             <span className="shimmer-text">Arya's</span>{' '}
-            <span className="text-blush-400">Magical</span>
+            <span className="text-blush-400">Magiska</span>
           </h1>
-          <h2 className="font-display text-2xl text-gold-500 italic mb-3">10th Birthday Party ✨</h2>
+          <h2 className="font-display text-2xl text-gold-500 italic mb-3">10-årsfest ✨</h2>
 
           <div className="rounded-2xl px-4 py-2 inline-block"
             style={{ background: 'linear-gradient(135deg, rgba(255,215,0,0.15), rgba(255,182,193,0.15))' }}>
             <p className="text-blush-400 font-semibold text-sm">
-              Hello <span className="shimmer-text font-bold">{guestName}</span>!
-              Arya has saved a special spot just for you 🌸
+              Hej <span className="shimmer-text font-bold">{guestName}</span>!
+              Arya har sparat en speciell plats precis för dig 🌸
             </p>
           </div>
         </motion.div>
@@ -156,14 +156,14 @@ export default function InviteScreen({ guestName }) {
               transition={{ type: 'spring', stiffness: 150 }}
             >
               <p className="text-4xl mb-2">🎉</p>
-              <h3 className="font-display text-2xl font-bold text-blush-400 mb-1">See you there!</h3>
-              <p className="text-blush-300 text-sm">Arya can't wait to celebrate with you!</p>
+              <h3 className="font-display text-2xl font-bold text-blush-400 mb-1">Vi ses där!</h3>
+              <p className="text-blush-300 text-sm">Arya ser fram emot att fira med dig!</p>
             </motion.div>
           ) : (
             <>
-              <p className="text-xs font-bold uppercase tracking-widest text-gold-500 mb-1">RSVP</p>
+              <p className="text-xs font-bold uppercase tracking-widest text-gold-500 mb-1">OSA</p>
               <p className="text-blush-300 text-sm mb-4">
-                Please let us know you're coming by <strong>{partyData.rsvpBy}</strong>
+                Låt oss veta att du kommer senast <strong>{partyData.rsvpBy}</strong>
               </p>
               <motion.button
                 onClick={handleRSVP}
@@ -172,10 +172,10 @@ export default function InviteScreen({ guestName }) {
                 whileHover={{ scale: 1.04 }}
                 whileTap={{ scale: 0.96 }}
               >
-                💌 Yes, I'll Be There! 💌
+                💌 Ja, jag kommer! 💌
               </motion.button>
               <p className="mt-3 text-xs text-blush-200">
-                or email: <a href={`mailto:${partyData.rsvpEmail}`}
+                eller mejla: <a href={`mailto:${partyData.rsvpEmail}`}
                   className="text-blush-300 underline">{partyData.rsvpEmail}</a>
               </p>
             </>
@@ -185,7 +185,7 @@ export default function InviteScreen({ guestName }) {
         {/* Footer */}
         <motion.div variants={card} className="text-center">
           <p className="text-blush-200 text-xs">
-            Made with 💖 for Arya's magical day
+            Gjord med 💖 för Aryas magiska dag
           </p>
           <div className="flex justify-center gap-2 mt-2 text-xl">
             {['🌸', '✨', '👑', '✨', '🌸'].map((e, i) => (

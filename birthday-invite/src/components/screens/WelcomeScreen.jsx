@@ -104,7 +104,7 @@ export default function WelcomeScreen({ guestName, onStart }) {
           variants={item}
           className="text-blush-300 font-semibold text-sm tracking-widest uppercase mb-3"
         >
-          Hello {guestName}! You've been invited ✨
+          Hej {guestName}! Du är inbjuden ✨
         </motion.p>
 
         {/* Main title */}
@@ -112,16 +112,16 @@ export default function WelcomeScreen({ guestName, onStart }) {
           variants={item}
           className="font-display text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-2"
         >
-          <span className="shimmer-text">Arya's Magical</span>
+          <span className="shimmer-text">Aryas Magiska</span>
           <br />
-          <span className="text-blush-400">10th Birthday</span>
+          <span className="text-blush-400">10-årsdag</span>
         </motion.h1>
 
         <motion.h2
           variants={item}
           className="font-display text-2xl sm:text-3xl text-gold-500 italic mb-6"
         >
-          Adventure ✨
+          Äventyr ✨
         </motion.h2>
 
         {/* Subtitle */}
@@ -129,8 +129,8 @@ export default function WelcomeScreen({ guestName, onStart }) {
           variants={item}
           className="text-blush-300 text-base sm:text-lg mb-10 leading-relaxed"
         >
-          A magical world awaits you.<br />
-          Are you ready to begin?
+          En magisk värld väntar dig.<br />
+          Är du redo att börja?
         </motion.p>
 
         {/* CTA button */}
@@ -144,7 +144,7 @@ export default function WelcomeScreen({ guestName, onStart }) {
           whileHover={{ scale: 1.08 }}
           whileTap={{ scale: 0.95 }}
         >
-          <span className="relative z-10">🌟 Start the Adventure 🌟</span>
+          <span className="relative z-10">🌟 Starta äventyret 🌟</span>
           <motion.div
             className="absolute inset-0 rounded-full"
             style={{ background: 'rgba(255,255,255,0.15)' }}
